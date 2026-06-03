@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Civ Builder</title>
+<style>
+  :root { --bg:#0a0c10; --panel:#11141b; --fg:#e6e9ef; --muted:#7e8a9a; --accent:#5b8def; --border:#1e232d; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; padding:64px 24px; }
+  h1 { font-size:2rem; margin:0 0 .25rem; letter-spacing:-.01em; }
+  .eyebrow { color:var(--accent); font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; margin-bottom:1.5rem; }
+  p.lead { color:var(--muted); font-size:1.1rem; }
+  .cards { display:grid; gap:16px; margin-top:40px; }
+  a.card { display:block; text-decoration:none; color:var(--fg); background:var(--panel);
+    border:1px solid var(--border); border-radius:14px; padding:20px 22px; transition:border-color .15s; }
+  a.card:hover { border-color:var(--accent); }
+  a.card strong { display:block; font-size:1.05rem; }
+  a.card span { color:var(--muted); font-size:.92rem; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:56px; border-top:1px solid var(--border); padding-top:20px; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Emergence Lab</div>
+    <h1>Civ Builder</h1>
+    <p class="lead">An AI-governed society simulator. Choose the intelligence that governs your people, set the laws, then watch ten autonomous agents live, vote, trade, innovate, and clash. Every run is different — nothing is scripted.</p>
+    <div class="cards">
+      <a class="card" href="./privacy.html"><strong>Privacy Policy →</strong><span>What the app does and does not do with your data. (Spoiler: it collects none.)</span></a>
+      <a class="card" href="./support.html"><strong>Support →</strong><span>Getting started, FAQ, and how to reach us.</span></a>
+    </div>
+    <footer>© 2026 Emergence Lab · Contact <a href="mailto:cfleming214@gmail.com">cfleming214@gmail.com</a></footer>
+  </div>
+</body>
+</html>
